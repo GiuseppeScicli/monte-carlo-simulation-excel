@@ -6,6 +6,9 @@
 ![No VBA](https://img.shields.io/badge/VBA-none-lightgrey)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue)
 
+![The JB_Power sheet in Excel: editable inputs, live results, self-updating conclusions and chart](images/excel_workbook_preview.png)
+*The `JB_Power` sheet of `03_Monte_Carlo_Inference.xlsx`: editable inputs (yellow), live results, written conclusions and the chart all recalculate with every press of F9.*
+
 This project collects four Excel workbooks on the core topics of the MSc course *Simulation Methods for Statistics*. Every simulation, test and conclusion is a live formula: there are no macros, no add-ins and no pasted values. Press **F9** and every Monte Carlo study runs again with new random numbers; tables, charts and written conclusions update to match. (The logistic-map and middle-square generators are deterministic: they change only when you edit their seeds.)
 
 The workbooks are designed to show two things:
